@@ -32,3 +32,51 @@ const AN = [
     heart: '<path d="M50 90C10 62 6 44 8 32C12 10 40 8 50 28C60 8 88 10 92 32C94 44 90 62 50 90Z"/>',
   },
   NUM = ["", "One", "Two", "Three", "Four", "Five"];
+
+const FRUIT = [
+  ["apple", "Crunch, crunch!"],
+  ["banana", "Peel, peel!"],
+  ["orange", "So juicy!"],
+  ["strawberry", "So sweet!"],
+  ["watermelon", "Slurp, slurp!"],
+  ["pear", "Yum, yum!"],
+];
+const FEELINGS = [
+  ["happy", "Ha, ha, ha!"],
+  ["sad", "Boo, hoo."],
+  ["angry", "Grrrr!"],
+  ["sleepy", "Yaaawn."],
+  ["surprised", "Oh!"],
+  ["silly", "Blah, blah, blah!"],
+];
+// Letter: [word, picture]
+const ABC = {
+  A: ["apple", "apple"],
+  B: ["ball", "ball"],
+  C: ["cat", "cat"],
+  D: ["duck", "duck"],
+  E: ["egg", "egg"],
+  F: ["fish", "fish"],
+  G: ["grapes", "grapes"],
+  H: ["house", "house"],
+  I: ["ice cream", "icecream"],
+  J: ["jellyfish", "jellyfish"],
+  K: ["kite", "kite"],
+  L: ["leaf", "leaf"],
+  M: ["mermaid", "mermaid"],
+  N: ["nest", "nest"],
+  O: ["octopus", "octopus"],
+  P: ["pig", "pig"],
+  Q: ["queen", "queen"],
+  R: ["rainbow", "rainbow"],
+  S: ["starfish", "starfish"],
+  T: ["turtle", "turtle"],
+  U: ["umbrella", "umbrella"],
+  V: ["van", "van"],
+  W: ["whale", "whale"],
+  X: ["box", "box"],
+  Y: ["yo-yo", "yoyo"],
+  Z: ["zebra", "zebra"],
+};
+const letterLine = (c) => (c === "X" ? "X is at the end of box!" : `${c} is for ${ABC[c][0]}!`);
+const NUMBERS = ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"];

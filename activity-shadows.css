@@ -1,0 +1,22 @@
+/* Shadows: find the shadow that belongs to the animal. */
+#play[data-g="shadows"] {
+  --g: light-dark(#ffe9b0, #6a5a9c);
+}
+.who {
+  width: min(46%, 32vh);
+}
+.shade {
+  width: min(29%, 26vh);
+}
+.who svg,
+.shade svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+.shade svg {
+  filter: brightness(0) opacity(0.72);
+}
+.shade.lit svg {
+  filter: none;
+}

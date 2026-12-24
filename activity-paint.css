@@ -1,0 +1,47 @@
+/* Paint: draw anything with a finger. */
+#play[data-g="paint"] {
+  --g: light-dark(#ffcfa3, #4a3563);
+}
+#play[data-g="paint"] #stage {
+  gap: 14px;
+}
+#paper {
+  width: 100%;
+  height: min(54vh, 560px);
+  background: #fff;
+  border-radius: 26px;
+  touch-action: none;
+  cursor: crosshair;
+  box-shadow: 0 7px 0 #1d2b4f26;
+}
+.paints,
+.tools {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.pot {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+}
+.pot.on {
+  outline: 5px solid var(--ink);
+}
+.tools button {
+  background: #fff;
+  color: var(--dk);
+  border-radius: 99px;
+  min-height: 52px;
+  padding: 0 20px;
+  font:
+    600 18px/1 Fredoka,
+    sans-serif;
+}
+#finish {
+  background: #d42f5b;
+  color: #fff;
+}

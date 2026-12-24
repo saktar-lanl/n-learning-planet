@@ -1,0 +1,59 @@
+/* Trace: follow a letter, number or shape with a finger. */
+#play[data-g="traceabc"] {
+  --g: light-dark(#ffd9a8, #5a3a55);
+}
+#play[data-g="trace123"] {
+  --g: light-dark(#b7ecc9, #1d5050);
+}
+#play[data-g="traceshapes"] {
+  --g: light-dark(#d5c8f8, #3b2f72);
+}
+#pad {
+  width: 100%;
+  height: min(58vh, 560px);
+  touch-action: none;
+  cursor: pointer;
+}
+#pad path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.road {
+  stroke: #fff;
+  stroke-width: 22;
+}
+.dash {
+  stroke: #9aa3bd;
+  stroke-width: 2.5;
+  stroke-dasharray: 1 7;
+}
+.ink {
+  stroke-width: 17;
+}
+#guide {
+  animation: glow 0.7s ease-in-out infinite alternate;
+}
+@keyframes glow {
+  to {
+    opacity: 0.55;
+  }
+}
+.prize {
+  position: absolute;
+  right: 4%;
+  top: 2%;
+  width: min(32%, 24vh);
+  z-index: 1;
+  background: #fff;
+  border-radius: 26px;
+  padding: 10px;
+}
+.prize svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+#pad:focus:not(:focus-visible) {
+  outline: none;
+}

@@ -1,0 +1,4 @@
+/* Fruit: meet six fruits, then find the one that is called. */
+#play[data-g="fruit"] {
+  --g: light-dark(#fff0a6, #57502a);
+}

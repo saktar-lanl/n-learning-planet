@@ -1,0 +1,4 @@
+/* Feelings: meet six feelings, then find the one that is called. */
+#play[data-g="feelings"] {
+  --g: light-dark(#ffcadb, #5c2c55);
+}

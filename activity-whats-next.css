@@ -1,0 +1,36 @@
+/* What's next: finish the pattern. */
+#play[data-g="whatsnext"] {
+  --g: light-dark(#cfe8a9, #35553c);
+}
+.line {
+  display: flex;
+  gap: 1.5%;
+  width: 100%;
+  max-width: 860px;
+  background: #ffffff8c;
+  border-radius: 26px;
+  padding: 12px;
+}
+.line span {
+  flex: 1;
+  aspect-ratio: 1;
+}
+.line svg,
+.opt svg {
+  width: 100%;
+  height: 100%;
+}
+.gap {
+  display: grid;
+  place-items: center;
+  background: #fff;
+  border-radius: 22%;
+  color: #d42f5b;
+  font:
+    700 clamp(26px, 6vw, 64px) / 1 Andika,
+    sans-serif;
+}
+.opt {
+  width: min(29%, 26vh);
+  aspect-ratio: 1;
+}

@@ -1,0 +1,17 @@
+/* My body: touch the nose, the hands, the feet and more. */
+#play[data-g="body"] {
+  --g: light-dark(#b5e4ff, #21457a);
+}
+#kidpic {
+  height: min(68vh, 640px);
+  width: 100%;
+  overflow: visible;
+}
+#kidpic [data-b] {
+  cursor: pointer;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+#kidpic [data-b]:focus:not(:focus-visible) {
+  outline: none;
+}

@@ -93,13 +93,13 @@ function put(html, pick) {
       }),
   );
 }
-function next(f, ms = 1900) {
+function next(f, ms = 1900, total = 5) {
   busy = true;
   turn++;
-  dots();
+  dots(total);
   later(() => {
     busy = false;
-    turn >= 5 ? win() : f();
+    turn >= total ? win() : f();
   }, ms);
 }
 function wrong(b, t, target) {
@@ -134,7 +134,21 @@ const fresh = (a) => {
   return x;
 };
 
-function meet(LIST, hello) {
+// Makes a part of a drawing work like a button, with a tap or the keyboard.
+function tappable(el, label, f) {
+  el.setAttribute("role", "button");
+  el.setAttribute("tabindex", "0");
+  el.setAttribute("aria-label", label);
+  el.addEventListener("click", f);
+  el.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      f();
+    }
+  });
+}
+// Meet six things, then find the one that is called. Used by Sea friends, Farm, Fruit and Feelings.
+function meet(LIST, hello, question = (n) => `Where is the ${n}?`, other = (n) => `That's the ${n}.`) {
   const met = new Set();
   let want = null;
   dots(0);
@@ -142,12 +156,11 @@ function meet(LIST, hello) {
     want = fresh(LIST.map((a) => a[0]));
     const few = [want, ...shuf(LIST.map((a) => a[0]).filter((n) => n !== want)).slice(0, turn < 2 ? 1 : 2)];
     stage.querySelectorAll(".an").forEach((b) => (b.hidden = !few.includes(b.dataset.n)));
-    ask(`Where is the ${want}?`);
+    ask(question(want));
   };
   put(
     LIST.map(
-      ([n], i) =>
-        `<button class="an" data-n="${n}" aria-label="${n}" style="color:#ff5c8a">${use(n)}</button>`,
+      ([n]) => `<button class="an" data-n="${n}" aria-label="${n}" style="color:#ff5c8a">${use(n)}</button>`,
     ).join(""),
     (b) => {
       const n = b.dataset.n,
@@ -170,7 +183,7 @@ function meet(LIST, hello) {
         happy();
         ask(s, `Yes! ${cap(n)}! ${s}`);
         next(find, 2300);
-      } else wrong(b, `That's the ${n}. Where is the ${want}?`, stage.querySelector(`[data-n=${want}]`));
+      } else wrong(b, `${other(n)} ${question(want)}`, stage.querySelector(`[data-n=${want}]`));
     },
   );
   ask(hello);

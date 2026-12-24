@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Learning world</title>
-<meta name="claude:search" content="A tap-and-listen learning website for a child turning three, set in an illustrated mermaid lagoon. Ten small games cover sea and farm animals, counting to five, colors, shapes, big and small, the letters of a name, a xylophone tune, a birthday cake, and dressing up a mermaid. Prompts are spoken aloud, wrong taps are gentle, and finished games earn a shell. Also: toddler games, preschool learning app, mermaid dress-up.">
+<meta name="claude:search" content="A tap-and-listen learning website for a 3-year-old, set in an illustrated mermaid lagoon. Twenty small activities cover tracing letters, numbers and shapes with a finger, painting, the alphabet, counting, colors, sizes, animals, fruit, feelings, body parts, matching, shadows, patterns, music, a birthday cake and dressing up a mermaid. Prompts are spoken aloud and wrong taps are gentle. Also: preschool games, toddler learning app, letter tracing.">
 <link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="home.css">
@@ -13,7 +13,16 @@
 <link rel="stylesheet" href="activity-count.css">
 <link rel="stylesheet" href="activity-colors.css">
 <link rel="stylesheet" href="activity-shapes.css">
-<link rel="stylesheet" href="activity-letters.css">
+<link rel="stylesheet" href="activity-alphabet.css">
+<link rel="stylesheet" href="activity-find-letters.css">
+<link rel="stylesheet" href="activity-trace.css">
+<link rel="stylesheet" href="activity-paint.css">
+<link rel="stylesheet" href="activity-fruit.css">
+<link rel="stylesheet" href="activity-feelings.css">
+<link rel="stylesheet" href="activity-body.css">
+<link rel="stylesheet" href="activity-matching.css">
+<link rel="stylesheet" href="activity-shadows.css">
+<link rel="stylesheet" href="activity-whats-next.css">
 <link rel="stylesheet" href="activity-big-and-small.css">
 <link rel="stylesheet" href="activity-farm.css">
 <link rel="stylesheet" href="activity-music.css">
@@ -21,7 +30,6 @@
 </head><body>
 <main id="scene">
 <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<g fill="#fff" opacity=".16"><path d="M180 0H290L160 800H-80ZM470 0H540L560 800H380ZM760 0H900L1120 800H860Z"/></g>
 <path d="M0 520Q120 380 270 450T560 470T860 420T1200 480V800H0Z" fill="var(--h1)"/>
 <path d="M0 640Q200 520 420 610T820 600T1200 570V800H0Z" fill="var(--h2)"/>
 <g fill="none" stroke="#fff" stroke-width="4" opacity=".6"><circle cx="420" cy="250" r="16"/><circle cx="448" cy="206" r="9"/><circle cx="700" cy="130" r="13"/><circle cx="1130" cy="330" r="18"/><circle cx="1104" cy="282" r="9"/><circle cx="60" cy="360" r="14"/><circle cx="600" cy="420" r="10"/></g>
@@ -37,16 +45,35 @@
 <path data-part="hair" d="M100 112Q94 48 150 48Q206 48 200 112Q192 82 164 70Q138 92 100 112Z" fill="var(--hair)"/>
 <circle cx="131" cy="108" r="7.5" fill="#24201f"/><circle cx="171" cy="108" r="7.5" fill="#24201f"/><circle cx="128.500" cy="105" r="2.800" fill="#fff"/><circle cx="168.500" cy="105" r="2.800" fill="#fff"/><path d="M122 103L115 99M180 103L187 99" stroke="#24201f" stroke-width="3.500" stroke-linecap="round"/><circle cx="119" cy="123" r="8" fill="#ff7f8f" opacity=".55"/><circle cx="183" cy="123" r="8" fill="#ff7f8f" opacity=".55"/><path d="M138 126Q151 140 164 126" stroke="#7c2f35" stroke-width="5" fill="none" stroke-linecap="round"/>
 <g data-part="crown"><path d="M116 60L108 22L132 38L150 8L168 38L192 22L184 60Q150 48 116 60Z" fill="var(--crown)"/><path d="M192 22L184 60Q168 54 156 53Q174 46 168 38Z" fill="#000" opacity=".12"/><circle cx="108" cy="21" r="7" fill="#fff"/><circle cx="150" cy="9" r="8" fill="#fff"/><circle cx="192" cy="21" r="7" fill="#fff"/></g></svg><span>Dress me up</span></a>
-<nav id="doors" aria-label="Games">
-<a href="#sea"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#octopus" x="4" y="2" width="104" height="104"/><use href="#crab" x="70" y="44" width="86" height="86"/></svg><span>Sea friends</span></a>
+<nav id="doors" aria-label="Activities">
+<section><h2>Trace and paint</h2><div class="set">
+<a href="#traceabc"><svg viewBox="0 0 160 130" aria-hidden="true"><g transform="translate(10 4)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M50 5L15 115M50 5L85 115M28 78H72" stroke="#fff" stroke-width="26"/><path d="M50 5L15 115M50 5L85 115M28 78H72" stroke="#d42f5b" stroke-width="9" stroke-dasharray="1 15"/></g><g transform="translate(112 52) rotate(32)"><path d="M0 0H22V56H0Z" fill="#8a4fd0"/><path d="M0 56H22L11 78Z" fill="#f2d2a8"/><path d="M7 70H15L11 78Z" fill="#8a4fd0"/><path d="M0 0H22V9H0Z" fill="#ff86b3"/></g></svg><span>Trace ABC</span></a>
+<a href="#trace123"><svg viewBox="0 0 160 130" aria-hidden="true"><g transform="translate(10 4)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 32C20 -4 82 -4 80 36C78 62 40 84 18 115H84" stroke="#fff" stroke-width="26"/><path d="M18 32C20 -4 82 -4 80 36C78 62 40 84 18 115H84" stroke="#2467c4" stroke-width="9" stroke-dasharray="1 15"/></g><g transform="translate(112 52) rotate(32)"><path d="M0 0H22V56H0Z" fill="#8a4fd0"/><path d="M0 56H22L11 78Z" fill="#f2d2a8"/><path d="M7 70H15L11 78Z" fill="#8a4fd0"/><path d="M0 0H22V9H0Z" fill="#ff86b3"/></g></svg><span>Trace 123</span></a>
+<a href="#traceshapes"><svg viewBox="0 0 160 130" aria-hidden="true"><g transform="translate(10 4)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M50 36C40 4 4 8 8 44C12 74 36 94 50 110C64 94 88 74 92 44C96 8 60 4 50 36" stroke="#fff" stroke-width="26"/><path d="M50 36C40 4 4 8 8 44C12 74 36 94 50 110C64 94 88 74 92 44C96 8 60 4 50 36" stroke="#127f72" stroke-width="9" stroke-dasharray="1 15"/></g><g transform="translate(112 52) rotate(32)"><path d="M0 0H22V56H0Z" fill="#8a4fd0"/><path d="M0 56H22L11 78Z" fill="#f2d2a8"/><path d="M7 70H15L11 78Z" fill="#8a4fd0"/><path d="M0 0H22V9H0Z" fill="#ff86b3"/></g></svg><span>Trace shapes</span></a>
+<a href="#paint"><svg viewBox="0 0 160 130" aria-hidden="true"><path d="M80 8C34 8 8 36 8 68C8 102 36 122 66 120C82 118 70 100 82 92C96 84 112 104 134 90C168 60 136 8 80 8Z" fill="#fff3dc"/><circle cx="48" cy="42" r="13" fill="#e8344e"/><circle cx="84" cy="30" r="13" fill="#ffc928"/><circle cx="120" cy="46" r="13" fill="#43ad49"/><circle cx="36" cy="78" r="13" fill="#2f7de1"/></svg><span>Paint</span></a>
+</div></section>
+<section><h2>Letters, numbers and shapes</h2><div class="set">
+<a href="#alphabet"><svg viewBox="0 0 160 130" aria-hidden="true"><g font-family="Andika,sans-serif" font-weight="700" font-size="42" text-anchor="middle" fill="#fff"><rect x="50" y="2" width="60" height="60" rx="10" fill="#f0642b"/><rect x="18" y="66" width="60" height="60" rx="10" fill="#8a4fd0"/><rect x="82" y="66" width="60" height="60" rx="10" fill="#d42f5b"/><text x="80" y="47">A</text><text x="48" y="111">B</text><text x="112" y="111">C</text></g></svg><span>Alphabet</span></a>
+<a href="#findletters"><svg viewBox="0 0 160 130" aria-hidden="true"><rect x="6" y="18" width="70" height="70" rx="14" fill="#127f72"/><text x="41" y="70" font-family="Andika,sans-serif" font-weight="700" font-size="50" text-anchor="middle" fill="#fff">M</text><circle cx="98" cy="68" r="36" fill="#ffffffb0" stroke="#d42f5b" stroke-width="10"/><path d="M124 96L150 122" stroke="#d42f5b" stroke-width="16" stroke-linecap="round"/><text x="98" y="86" font-family="Andika,sans-serif" font-weight="700" font-size="50" text-anchor="middle" fill="#1d2b4f">S</text></svg><span>Find letters</span></a>
 <a href="#count"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#fish" x="2" y="0" width="78" height="78" color="#ff8420"/><use href="#fish" x="74" y="26" width="78" height="78" color="#ffc928"/><use href="#fish" x="12" y="60" width="72" height="72" color="#ff5c8a"/></svg><span>Count</span></a>
 <a href="#colours"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#balloon" x="6" y="32" width="82" height="82" color="#ffc928"/><use href="#balloon" x="76" y="4" width="78" height="78" color="#e8344e"/><use href="#balloon" x="88" y="78" width="50" height="50" color="#8a4fd0"/></svg><span>Colors</span></a>
 <a href="#shapes"><svg viewBox="0 0 160 130" aria-hidden="true"><rect x="10" y="56" width="62" height="62" rx="7" fill="#8a4fd0"/><circle cx="118" cy="86" r="35" fill="#e8344e"/><path d="M80 4L92 32L122 35L100 55L106 84L80 69L54 84L60 55L38 35L68 32Z" fill="#ffc928" stroke="#ffc928" stroke-width="6" stroke-linejoin="round"/></svg><span>Shapes</span></a>
-<a href="#letters"><svg viewBox="0 0 160 130" aria-hidden="true"><g font-family="Andika,sans-serif" font-weight="700" font-size="42" text-anchor="middle" fill="#fff"><rect x="50" y="2" width="60" height="60" rx="10" fill="#f0642b"/><rect x="18" y="66" width="60" height="60" rx="10" fill="#8a4fd0"/><rect x="82" y="66" width="60" height="60" rx="10" fill="#d42f5b"/><text x="80" y="47">A</text><text x="48" y="111">B</text><text x="112" y="111">C</text></g></svg><span>Letters</span></a>
 <a href="#sizes"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#whale" x="-6" y="-8" width="128" height="128"/><use href="#whale" x="104" y="72" width="54" height="54"/></svg><span>Big and small</span></a>
+</div></section>
+<section><h2>My world</h2><div class="set">
+<a href="#sea"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#octopus" x="4" y="2" width="104" height="104"/><use href="#crab" x="70" y="44" width="86" height="86"/></svg><span>Sea friends</span></a>
 <a href="#animals"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#sheep" x="74" y="22" width="84" height="84"/><use href="#cow" x="2" y="10" width="112" height="112"/></svg><span>Farm</span></a>
+<a href="#fruit"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#strawberry" x="80" y="42" width="80" height="80"/><use href="#apple" x="2" y="8" width="104" height="104"/></svg><span>Fruit</span></a>
+<a href="#feelings"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#sad" x="76" y="44" width="80" height="80"/><use href="#happy" x="4" y="6" width="100" height="100"/></svg><span>Feelings</span></a>
+<a href="#body"><svg viewBox="0 0 160 130" aria-hidden="true"><path d="M34 60Q22 6 80 4T126 60Q134 100 80 100T34 60Z" fill="#3b2430"/><circle cx="26" cy="38" r="17" fill="#3b2430"/><circle cx="134" cy="38" r="17" fill="#3b2430"/><path d="M38 66Q38 26 80 26T122 66Q122 114 80 114T38 66Z" fill="#d99a6c"/><path d="M38 60Q40 18 80 18T122 60Q110 42 90 36Q66 52 38 60Z" fill="#3b2430"/><circle cx="62" cy="70" r="7" fill="#24201f"/><circle cx="98" cy="70" r="7" fill="#24201f"/><ellipse cx="80" cy="82" rx="7" ry="5" fill="#b87449"/><path d="M64 92Q80 108 96 92Z" fill="#a8323f"/></svg><span>My body</span></a>
+</div></section>
+<section><h2>Think and play</h2><div class="set">
+<a href="#matching"><svg viewBox="0 0 160 130" aria-hidden="true"><rect x="4" y="14" width="72" height="92" rx="14" fill="#fff"/><rect x="84" y="24" width="72" height="92" rx="14" fill="#fff"/><use href="#crab" x="9" y="28" width="62" height="62"/><use href="#crab" x="89" y="38" width="62" height="62"/></svg><span>Matching</span></a>
+<a href="#shadows"><svg viewBox="0 0 160 130" aria-hidden="true"><g style="filter:brightness(0) opacity(.6)"><use href="#turtle" x="66" y="34" width="94" height="94"/></g><use href="#turtle" x="0" y="4" width="94" height="94"/></svg><span>Shadows</span></a>
+<a href="#whatsnext"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#fish" x="-2" y="2" width="58" height="58" color="#ff5c8a"/><use href="#starfish" x="52" y="2" width="54" height="54"/><use href="#fish" x="104" y="2" width="58" height="58" color="#ff5c8a"/><rect x="50" y="66" width="60" height="60" rx="16" fill="#fff"/><text x="80" y="113" font-family="Andika,sans-serif" font-weight="700" font-size="46" text-anchor="middle" fill="#d42f5b">?</text></svg><span>What’s next?</span></a>
 <a href="#music"><svg viewBox="0 0 160 130" aria-hidden="true"><rect x="12" y="8" width="24" height="114" rx="9" fill="#e8344e"/><rect x="40" y="15" width="24" height="100" rx="9" fill="#ff8a2b"/><rect x="68" y="22" width="24" height="86" rx="9" fill="#ffc928"/><rect x="96" y="29" width="24" height="72" rx="9" fill="#43ad49"/><rect x="124" y="36" width="24" height="58" rx="9" fill="#8a4fd0"/></svg><span>Music</span></a>
 <a href="#cake"><svg viewBox="0 0 160 130" aria-hidden="true"><path d="M20 68Q20 56 32 56H128Q140 56 140 68V120H20Z" fill="#ff86b3"/><path d="M120 56H128Q140 56 140 68V120H106Q126 92 120 56Z" fill="#e8649a"/><path d="M20 68Q20 56 32 56H128Q140 56 140 68V80q-10 14-20 0q-10 14-20 0q-10 14-20 0q-10 14-20 0q-10 14-20 0q-10 14-20 0Z" fill="#fff"/><rect x="44" y="28" width="9" height="30" rx="3" fill="#2f7de1"/><path d="M48.5 6Q58 20 48.5 26Q39 20 48.5 6Z" fill="#ffc928"/><rect x="76" y="28" width="9" height="30" rx="3" fill="#8a4fd0"/><path d="M80.5 6Q90 20 80.5 26Q71 20 80.5 6Z" fill="#ffc928"/><rect x="108" y="28" width="9" height="30" rx="3" fill="#179c8c"/><path d="M112.5 6Q122 20 112.5 26Q103 20 112.5 6Z" fill="#ffc928"/></svg><span>Birthday</span></a>
+</div></section>
 </nav></div>
 <div id="garden" role="img" aria-label="Shells found"></div>
 </main>
@@ -74,7 +101,11 @@
 <div><h3>Big and small</h3><p>Sort shoes or spoons together: who has the big one, who has the small one?</p></div>
 <div><h3>Birthday</h3><p>Practice “How old are you?” and holding up three fingers before the day.</p></div>
 <div><h3>Shapes</h3><p>Go on a circle hunt: plates, wheels, buttons, the moon.</p></div>
-<div><h3>Letters</h3><p>Hunt for the first letter of her name on signs and cereal boxes.</p></div>
+<div><h3>Alphabet</h3><p>Pick a letter of the day and hunt for it on signs and cereal boxes.</p></div>
+<div><h3>Tracing</h3><p>Draw big shapes with a finger in flour, sand or bath foam. Wobbly lines are just right at this age.</p></div>
+<div><h3>Feelings</h3><p>Pull a face in the mirror and let her guess how you feel.</p></div>
+<div><h3>Matching</h3><p>Pair up socks from the laundry together.</p></div>
+<div><h3>What’s next?</h3><p>Lay out spoon, cup, spoon, cup, and ask what goes next.</p></div>
 <div><h3>Music</h3><p>Tap slow, then fast, on a pan. Can she copy your rhythm?</p></div>
 </div></div></section>
 
@@ -86,13 +117,25 @@
 <script src="pictures-sea.js"></script>
 <script src="pictures-farm.js"></script>
 <script src="pictures-items.js"></script>
+<script src="pictures-words.js"></script>
+<script src="pictures-people.js"></script>
 <!-- Activities -->
 <script src="activity-mermaid.js"></script>
 <script src="activity-sea-friends.js"></script>
 <script src="activity-count.js"></script>
 <script src="activity-colors.js"></script>
 <script src="activity-shapes.js"></script>
-<script src="activity-letters.js"></script>
+<script src="trace-paths.js"></script>
+<script src="activity-alphabet.js"></script>
+<script src="activity-find-letters.js"></script>
+<script src="activity-trace.js"></script>
+<script src="activity-paint.js"></script>
+<script src="activity-fruit.js"></script>
+<script src="activity-feelings.js"></script>
+<script src="activity-body.js"></script>
+<script src="activity-matching.js"></script>
+<script src="activity-shadows.js"></script>
+<script src="activity-whats-next.js"></script>
 <script src="activity-big-and-small.js"></script>
 <script src="activity-farm.js"></script>
 <script src="activity-music.js"></script>

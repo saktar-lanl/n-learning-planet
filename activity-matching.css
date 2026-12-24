@@ -1,0 +1,32 @@
+/* Matching: turn over the shells and find two the same. */
+#play[data-g="matching"] {
+  --g: light-dark(#9fe0dc, #1a4f5e);
+}
+.card {
+  width: min(42%, 23vh);
+  aspect-ratio: 1;
+  border-radius: 26px;
+  background: #fff;
+  padding: 10px;
+  box-shadow: 0 7px 0 #1d2b4f33;
+}
+@media (min-width: 601px) {
+  .card {
+    width: min(27%, 30vh);
+  }
+}
+.card span {
+  display: block;
+}
+.card svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+.card:not(.up) {
+  background: #8a4fd0;
+}
+.card:not(.up) .front,
+.card.up .back {
+  display: none;
+}

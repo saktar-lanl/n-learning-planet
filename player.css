@@ -194,3 +194,46 @@
     transform: scale(0.05);
   }
 }
+
+/* A sideways row of letters, numbers or shapes to choose from. */
+.strip {
+  flex-basis: 100%;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 6px 4px 12px;
+  position: relative;
+}
+.strip::before,
+.strip::after {
+  content: "";
+  margin: auto;
+}
+#stage .strip button {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  background: #fff;
+  color: var(--dk);
+  font:
+    700 28px/1 Andika,
+    sans-serif;
+  display: grid;
+  place-items: center;
+}
+#stage .strip button.on {
+  background: #d42f5b;
+  color: #fff;
+}
+.strip svg {
+  width: 36px;
+  height: 36px;
+}
+.strip path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 11;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

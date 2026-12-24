@@ -1,0 +1,63 @@
+/* Alphabet: every letter from A to Z with a picture and a word. */
+#play[data-g="alphabet"] {
+  --g: light-dark(#ffc4b0, #5b2f5e);
+}
+.turn {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+.turn svg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: #1d2b4f;
+  stroke-width: 7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.page {
+  flex: 0 1 520px;
+  width: calc(100% - 190px);
+  background: #fff;
+  color: var(--dk);
+  border-radius: 36px;
+  padding: 14px;
+  display: grid;
+  justify-items: center;
+  box-shadow: 0 8px 0 #1d2b4f2b;
+}
+.page b {
+  font:
+    700 clamp(72px, 17vh, 150px) / 1 Andika,
+    sans-serif;
+}
+.page small {
+  font-size: 0.8em;
+  margin-left: 0.15em;
+}
+.page > svg {
+  width: 100%;
+  height: min(30vh, 270px);
+}
+.page span {
+  font:
+    600 clamp(24px, 4vh, 36px) / 1.3 Fredoka,
+    sans-serif;
+}
+@media (max-width: 600px) {
+  #play[data-g="alphabet"] #stage {
+    gap: 10px;
+  }
+  .turn {
+    width: 52px;
+    height: 52px;
+  }
+  .page {
+    flex-basis: calc(100% - 128px);
+  }
+}
