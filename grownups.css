@@ -1,5 +1,6 @@
-/* The section for grown-ups. */
+/* The page for her name and the voice. Open it by adding #name to the address. */
 #grownups {
+  min-height: 100%;
   background: var(--deep);
   color: #fff;
   padding: clamp(32px, 5vw, 64px) max(16px, 5vw);
@@ -55,16 +56,11 @@
   border: 2px solid #ffffff80;
   border-radius: 14px;
 }
-#tips {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-  gap: 24px 40px;
-  margin-top: 20px;
-}
-#tips h3 {
-  font-size: 22px;
-  color: #ffd33d;
-}
-#tips p {
-  margin: 6px 0;
+#done {
+  display: inline-block;
+  background: #d42f5b;
+  color: #fff;
+  border-radius: 99px;
+  padding: 14px 34px;
+  text-decoration: none;
 }

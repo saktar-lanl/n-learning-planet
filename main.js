@@ -10,7 +10,9 @@ function route() {
   } catch {}
   const h = location.hash.slice(1);
   game = Object.hasOwn(G, h) ? h : "";
-  $("scene").hidden = $("grownups").hidden = !!game;
+  const names = h === "name"; // the page for her name and the voice
+  $("scene").hidden = !!game || names;
+  $("grownups").hidden = !names;
   $("play").hidden = !game;
   if (game) {
     $("play").dataset.g = game;
@@ -19,7 +21,7 @@ function route() {
   } else {
     title();
     stage.innerHTML = "";
-    h === "grownups" ? $("grownups").scrollIntoView() : scrollTo(0, 0);
+    scrollTo(0, 0);
   }
 }
 $("hear").onclick = () => speak(said);

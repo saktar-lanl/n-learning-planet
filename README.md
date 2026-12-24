@@ -25,6 +25,7 @@ All files sit together, with no folders. The start of each name shows what it is
 | `activity-paint` | Finger painting |
 | `activity-fruit` | Meet and find fruit |
 | `activity-feelings` | Meet and find feelings |
+| `activity-babies`, `pictures-babies.js` | Look after a baby or a stuffie |
 | `activity-body` | Touch the nose, hands, feet and more |
 | `activity-matching` | Find two the same |
 | `activity-shadows` | Match an animal to its shadow |
@@ -47,6 +48,8 @@ Each activity has two files: `.js` for how it works and `.css` for how it looks.
 - Name or birthday: `settings.js`
 - Animals, sounds or colors: `data.js`
 - One activity: its `activity-` files
+
+To change the name on one device only, open the site with `#name` at the end of the address.
 
 ## Add an activity
 

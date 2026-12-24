@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Learning world</title>
-<meta name="claude:search" content="A tap-and-listen learning website for a 3-year-old, set in an illustrated mermaid lagoon. Twenty small activities cover tracing letters, numbers and shapes with a finger, painting, the alphabet, counting, colors, sizes, animals, fruit, feelings, body parts, matching, shadows, patterns, music, a birthday cake and dressing up a mermaid. Prompts are spoken aloud and wrong taps are gentle. Also: preschool games, toddler learning app, letter tracing.">
+<meta name="claude:search" content="A tap-and-listen learning website for a 3-year-old, set in an illustrated mermaid lagoon. Twenty-one small activities cover caring for a baby and stuffed animals, tracing letters, numbers and shapes with a finger, painting, the alphabet, counting, colors, sizes, animals, fruit, feelings, body parts, matching, shadows, patterns, music, a birthday cake and dressing up a mermaid. Prompts are spoken aloud and wrong taps are gentle. Also: preschool games, toddler learning app, letter tracing.">
 <link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="home.css">
@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="activity-fruit.css">
 <link rel="stylesheet" href="activity-feelings.css">
 <link rel="stylesheet" href="activity-body.css">
+<link rel="stylesheet" href="activity-babies.css">
 <link rel="stylesheet" href="activity-matching.css">
 <link rel="stylesheet" href="activity-shadows.css">
 <link rel="stylesheet" href="activity-whats-next.css">
@@ -36,7 +37,7 @@
 <g transform="translate(60 760) scale(1.2)" stroke="#1c9c7c" stroke-width="16" fill="none" stroke-linecap="round"><path d="M0 0Q-26 -50 0 -96T0 -190M34 0Q56 -40 36 -78T44 -140M-32 0Q-54 -34 -36 -64T-44 -112"/></g><g transform="translate(1130 750) scale(1.35)" stroke="#1c9c7c" stroke-width="16" fill="none" stroke-linecap="round"><path d="M0 0Q-26 -50 0 -96T0 -190M34 0Q56 -40 36 -78T44 -140M-32 0Q-54 -34 -36 -64T-44 -112"/></g><g transform="translate(720 750) scale(0.7)" stroke="#25b48c" stroke-width="16" fill="none" stroke-linecap="round"><path d="M0 0Q-26 -50 0 -96T0 -190M34 0Q56 -40 36 -78T44 -140M-32 0Q-54 -34 -36 -64T-44 -112"/></g><g transform="translate(210 770) scale(1)" stroke="#ff7a6b" stroke-width="20" fill="none" stroke-linecap="round"><path d="M0 0V-110M0 -30Q-46 -34 -46 -84M0 -50Q44 -52 44 -104M-46 -62Q-70 -66 -70 -92"/></g><g transform="translate(960 760) scale(1.15)" stroke="#ff86b3" stroke-width="20" fill="none" stroke-linecap="round"><path d="M0 0V-110M0 -30Q-46 -34 -46 -84M0 -50Q44 -52 44 -104M-46 -62Q-70 -66 -70 -92"/></g><g transform="translate(500 760) scale(0.75)" stroke="#ffb03a" stroke-width="20" fill="none" stroke-linecap="round"><path d="M0 0V-110M0 -30Q-46 -34 -46 -84M0 -50Q44 -52 44 -104M-46 -62Q-70 -66 -70 -92"/></g>
 <path d="M0 736Q320 680 640 726T1200 706V800H0Z" fill="var(--h3)"/>
 </svg>
-<header><h1 id="title">Learning world</h1><p id="sleeps"></p><a href="#grownups">Grown-ups</a></header>
+<header><h1 id="title">Learning world</h1><p id="sleeps"></p></header>
 <div id="pool"><a id="hero" href="#mermaid"><svg id="merm" viewBox="36 0 220 424" aria-hidden="true"><g data-part="hair" fill="var(--hair)"><path d="M150 34C92 30 68 72 72 122C74 162 40 178 50 226C76 234 98 214 106 192H196C206 218 232 230 252 216C260 176 226 162 228 122C232 72 208 30 150 34Z"/><path d="M80 146Q76 184 64 208M220 146Q226 182 238 204" stroke="#fff" stroke-width="4" fill="none" opacity=".25" stroke-linecap="round"/></g>
 <g data-part="tail" fill="var(--tail)"><path d="M164 372Q116 370 92 416Q142 420 168 394Q198 424 240 408Q216 368 176 370Z"/><path d="M168 394Q198 424 240 408Q216 368 176 370Z" fill="#000" opacity=".12"/><path d="M112 228H188Q202 280 180 324Q166 354 180 382L158 386Q128 352 126 318Q102 278 112 228Z"/><path d="M188 228Q202 280 180 324Q166 354 180 382L168 384Q148 350 160 316Q178 280 170 228Z" fill="#000" opacity=".13"/><path d="M118 256q9 12 18 0q9 12 18 0q9 12 18 0q8 12 16 0M120 282q9 12 18 0q9 12 18 0q9 12 18 0M130 308q9 12 18 0q9 12 18 0" stroke="#fff" stroke-width="4" fill="none" opacity=".6" stroke-linecap="round"/><path d="M106 412Q130 392 160 386M224 404Q200 388 178 384" stroke="#fff" stroke-width="4" opacity=".5" fill="none" stroke-linecap="round"/></g>
 <path d="M138 138H162V172H138Z" fill="#a96f46"/><circle cx="58" cy="138" r="13" fill="#c98a5e"/><circle cx="192" cy="230" r="12" fill="#c98a5e"/>
@@ -61,6 +62,7 @@
 <a href="#sizes"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#whale" x="-6" y="-8" width="128" height="128"/><use href="#whale" x="104" y="72" width="54" height="54"/></svg><span>Big and small</span></a>
 </div></section>
 <section><h2>My world</h2><div class="set">
+<a href="#babies"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#care-teddy" x="70" y="10" width="92" height="118"/><use href="#care-baby" x="0" y="2" width="98" height="126"/></svg><span>Baby care</span></a>
 <a href="#sea"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#octopus" x="4" y="2" width="104" height="104"/><use href="#crab" x="70" y="44" width="86" height="86"/></svg><span>Sea friends</span></a>
 <a href="#animals"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#sheep" x="74" y="22" width="84" height="84"/><use href="#cow" x="2" y="10" width="112" height="112"/></svg><span>Farm</span></a>
 <a href="#fruit"><svg viewBox="0 0 160 130" aria-hidden="true"><use href="#strawberry" x="80" y="42" width="80" height="80"/><use href="#apple" x="2" y="8" width="104" height="104"/></svg><span>Fruit</span></a>
@@ -84,30 +86,16 @@
 <div id="stage"></div>
 </section>
 
-<section id="grownups"><div>
-<h2>For grown-ups</h2>
-<p>No reading needed: every game talks, so turn the sound up. Wrong taps only get a gentle hint. Each game starts easy, with fewer things to choose from. Finishing one earns a shell for the sea floor, which makes a natural place to stop.</p>
+<!-- Not linked from the home page. Open it by adding #name to the end of the address. -->
+<section id="grownups" hidden><div>
+<h2>Name and voice</h2>
 <div id="set"><label for="kid">Her first name<input type="text" id="kid" maxlength="10" autocomplete="off" spellcheck="false" placeholder="Type her name"></label>
 <label for="say">How to say it, if the voice gets it wrong<input type="text" id="say" maxlength="30" autocomplete="off" spellcheck="false" placeholder="Spell it how it sounds"></label>
 <label class="ck" for="voice"><input type="checkbox" id="voice" checked>Speak out loud</label>
 <button id="clear">Clear the shells</button></div>
-<p>Changes to her name, the mermaid’s colors and the shells stay in this browser only.</p>
-<h3>Keep it going away from the screen</h3>
-<div id="tips">
-<div><h3>Mermaid</h3><p>At bath time, ask what color her mermaid’s tail is today, and what she had for lunch.</p></div>
-<div><h3>Animals</h3><p>Make a sound and let her guess who it is. Then swap, and guess hers.</p></div>
-<div><h3>Count</h3><p>Count stairs, grapes or socks, touching each one as you say its number.</p></div>
-<div><h3>Colors</h3><p>Pick a color at breakfast and spot it together all day.</p></div>
-<div><h3>Big and small</h3><p>Sort shoes or spoons together: who has the big one, who has the small one?</p></div>
-<div><h3>Birthday</h3><p>Practice “How old are you?” and holding up three fingers before the day.</p></div>
-<div><h3>Shapes</h3><p>Go on a circle hunt: plates, wheels, buttons, the moon.</p></div>
-<div><h3>Alphabet</h3><p>Pick a letter of the day and hunt for it on signs and cereal boxes.</p></div>
-<div><h3>Tracing</h3><p>Draw big shapes with a finger in flour, sand or bath foam. Wobbly lines are just right at this age.</p></div>
-<div><h3>Feelings</h3><p>Pull a face in the mirror and let her guess how you feel.</p></div>
-<div><h3>Matching</h3><p>Pair up socks from the laundry together.</p></div>
-<div><h3>What’s next?</h3><p>Lay out spoon, cup, spoon, cup, and ask what goes next.</p></div>
-<div><h3>Music</h3><p>Tap slow, then fast, on a pan. Can she copy your rhythm?</p></div>
-</div></div></section>
+<p>These are saved in this browser only.</p>
+<a id="done" href="#home">Done</a>
+</div></section>
 
 <!-- Settings and shared code -->
 <script src="settings.js"></script>
@@ -119,6 +107,7 @@
 <script src="pictures-items.js"></script>
 <script src="pictures-words.js"></script>
 <script src="pictures-people.js"></script>
+<script src="pictures-babies.js"></script>
 <!-- Activities -->
 <script src="activity-mermaid.js"></script>
 <script src="activity-sea-friends.js"></script>
@@ -133,6 +122,7 @@
 <script src="activity-fruit.js"></script>
 <script src="activity-feelings.js"></script>
 <script src="activity-body.js"></script>
+<script src="activity-babies.js"></script>
 <script src="activity-matching.js"></script>
 <script src="activity-shadows.js"></script>
 <script src="activity-whats-next.js"></script>

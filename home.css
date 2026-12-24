@@ -25,7 +25,7 @@
 }
 #scene h1 {
   font-size: clamp(30px, 5vw, 52px);
-  max-width: calc(100% - 120px);
+
   overflow-wrap: anywhere;
 }
 #sleeps {
@@ -33,18 +33,6 @@
   font:
     600 clamp(17px, 2vw, 22px) / 1.2 Fredoka,
     sans-serif;
-}
-#scene header a {
-  position: absolute;
-  right: max(16px, 3vw);
-  top: 18px;
-  color: var(--dk);
-  background: #fff;
-  border-radius: 99px;
-  padding: 9px 16px;
-  min-height: 44px;
-  text-decoration: none;
-  font-size: 15px;
 }
 #pool {
   flex: 1;

@@ -1,0 +1,125 @@
+/* Baby care: feed, burp, change, play, wrap up and sing to sleep. */
+#play[data-g="babies"] {
+  --g: light-dark(#ffd3e4, #573062);
+}
+#play[data-g="babies"] #stage {
+  gap: 14px;
+}
+.friend {
+  width: min(44%, 25vh);
+}
+.friend svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 300/390;
+}
+#room {
+  width: 100%;
+  height: min(54vh, 580px);
+}
+.wall {
+  fill: #c9ecfa;
+  transition: fill 1s;
+}
+.floor {
+  fill: #f0c78f;
+  transition: fill 1s;
+}
+.sky {
+  fill: #7fd0f5;
+  transition: fill 1s;
+}
+.sun {
+  fill: #ffd23e;
+}
+.night .wall {
+  fill: #4b4a96;
+}
+.night .floor {
+  fill: #6d5490;
+}
+.night .sky {
+  fill: #1d2357;
+}
+.night .sun {
+  fill: #fdf3cf;
+}
+#friend {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+.joy {
+  animation: joy 0.8s 2;
+}
+.pat {
+  animation: patpat 0.35s;
+}
+.rock {
+  animation: rock 2.6s ease-in-out infinite alternate;
+}
+.tear {
+  animation: drip 1s ease-in infinite;
+}
+.smell {
+  animation: glow 0.8s ease-in-out infinite alternate;
+}
+.care-tools {
+  flex-basis: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+.care-tools button {
+  width: min(29%, 17vh);
+  aspect-ratio: 1;
+  background: #cfe6fa;
+  border-radius: 28px;
+  padding: 12px;
+  touch-action: none;
+  box-shadow: 0 7px 0 #1d2b4f2e;
+}
+#stage .care-tools button.held {
+  transition: none;
+  z-index: 3;
+  position: relative;
+  box-shadow: none;
+  background: none;
+  transform: scale(1.2);
+}
+.care-tools svg {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+@media (min-width: 601px) {
+  .friend {
+    width: min(22%, 36vh);
+  }
+}
+@keyframes joy {
+  40% {
+    transform: translateY(-12px) rotate(-3deg);
+  }
+  70% {
+    transform: rotate(3deg);
+  }
+}
+@keyframes patpat {
+  50% {
+    transform: translateY(7px) scaleY(0.96);
+  }
+}
+@keyframes rock {
+  from {
+    transform: rotate(-5deg);
+  }
+  to {
+    transform: rotate(5deg);
+  }
+}
+@keyframes drip {
+  to {
+    transform: translateY(16px);
+    opacity: 0;
+  }
+}
