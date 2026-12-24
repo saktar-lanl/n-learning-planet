@@ -1,0 +1,49 @@
+/* Count: tap one to five fish and hear each number. */
+#play[data-g="count"] {
+  --g: light-dark(#74c9f2, #17457c);
+}
+.dk {
+  position: relative;
+  width: min(29%, 30vh);
+}
+.dk svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+.dk b {
+  position: absolute;
+  left: 50%;
+  top: -6%;
+  translate: -50%;
+  background: #fff;
+  color: var(--dk);
+  border-radius: 50%;
+  width: 58px;
+  height: 58px;
+  font:
+    700 38px/56px Andika,
+    sans-serif;
+}
+@media (max-width: 600px) {
+  .dk {
+    width: min(42%, 20vh);
+  }
+  .dk b {
+    left: 18%;
+    top: 2%;
+    width: 46px;
+    height: 46px;
+    font-size: 30px;
+    line-height: 44px;
+  }
+}
+.dk::after {
+  content: none;
+  position: absolute;
+  inset: 78% 0 4%;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0.35;
+  z-index: -1;
+}

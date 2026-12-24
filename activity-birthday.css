@@ -1,0 +1,22 @@
+/* Birthday: put three candles on the cake, then blow them out. */
+#play[data-g="cake"] {
+  --g: light-dark(#ffd0e2, #642c58);
+}
+#cake {
+  width: min(92%, 52vh);
+  height: auto;
+  overflow: visible;
+}
+.cd {
+  width: min(22%, 86px);
+}
+#cake g[data-c] {
+  cursor: pointer;
+}
+.cd svg {
+  width: 100%;
+  height: auto;
+}
+#cake g:focus:not(:focus-visible) {
+  outline: none;
+}

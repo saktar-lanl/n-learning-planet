@@ -1,0 +1,4 @@
+/* Sea friends: meet six sea animals, then find the one that is called. */
+#play[data-g="sea"] {
+  --g: light-dark(#8fe3e6, #14486f);
+}

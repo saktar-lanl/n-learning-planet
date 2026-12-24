@@ -1,0 +1,21 @@
+/* Colors: pop the bubble in the color that is called. */
+#play[data-g="colours"] {
+  --g: light-dark(#bfe9fb, #26397c);
+}
+.bl {
+  width: min(22%, 28vh);
+}
+.bl svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  animation: bob 3s ease-in-out infinite alternate;
+}
+.bl:nth-child(even) svg {
+  animation-delay: -1.6s;
+}
+@media (max-width: 600px) {
+  .bl {
+    width: min(43%, 26vh);
+  }
+}

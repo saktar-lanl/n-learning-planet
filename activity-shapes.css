@@ -1,0 +1,13 @@
+/* Shapes: find the shape that fits the outline. */
+#play[data-g="shapes"] {
+  --g: light-dark(#ffe08a, #4b3a78);
+}
+.hole {
+  width: min(62%, 36vh);
+}
+.hole svg,
+.sh svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}

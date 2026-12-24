@@ -1,0 +1,82 @@
+/* Colors, fonts and rules shared by the whole site. */
+:root {
+  color-scheme: light dark;
+  --sky: light-dark(#a6f0ea, #17508a);
+  --sky2: light-dark(#2f9fd6, #0c2350);
+  --h1: light-dark(#55bfdc, #1d5b8c);
+  --h2: light-dark(#2583b8, #143f6d);
+  --h3: light-dark(#ffdf9e, #7a6a86);
+  --deep: light-dark(#123e6b, #0a1d3d);
+  --tail: #ff5c8a;
+  --hair: #3b2430;
+  --top: #8a4fd0;
+  --crown: #ffd23e;
+  --ink: light-dark(#1d2b4f, #fff);
+  --card: light-dark(#fff, #fff);
+  --dk: #1d2b4f;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+[hidden] {
+  display: none !important;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--h3);
+  color: var(--ink);
+  font:
+    17px/1.55 Andika,
+    "Comic Sans MS",
+    sans-serif;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+h1,
+h2,
+h3 {
+  font-family: Fredoka, Andika, sans-serif;
+  font-weight: 600;
+  line-height: 1.05;
+  margin: 0;
+}
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 5px solid #ff4f7b;
+  outline-offset: 3px;
+  border-radius: 18px;
+}
+svg {
+  display: block;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

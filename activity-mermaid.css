@@ -1,0 +1,48 @@
+/* Dress up the mermaid: tap a part of her to change its color, then make her dance. */
+#play[data-g="mermaid"] {
+  --g: light-dark(#b9c8ff, #2b2f77);
+}
+#stage .m {
+  height: min(62vh, 560px);
+  width: 100%;
+  overflow: visible;
+}
+.m [data-part] {
+  cursor: pointer;
+}
+.m [data-part]:focus:not(:focus-visible) {
+  outline: none;
+}
+.m.dance {
+  animation: dance 2.4s ease-in-out;
+  transform-origin: 50% 60%;
+}
+#go {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ff4f7b;
+  color: #fff;
+  font:
+    600 26px/1 Fredoka,
+    sans-serif;
+  border-radius: 99px;
+  padding: 16px 34px;
+  min-height: 72px;
+  box-shadow: 0 6px 0 #1d2b4f33;
+  background: #d42f5b;
+}
+@keyframes dance {
+  20% {
+    transform: rotate(-14deg) translateY(-10px);
+  }
+  40% {
+    transform: rotate(14deg);
+  }
+  60% {
+    transform: rotate(-14deg) translateY(-14px);
+  }
+  80% {
+    transform: rotate(14deg);
+  }
+}

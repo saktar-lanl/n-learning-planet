@@ -1,0 +1,70 @@
+/* The section for grown-ups. */
+#grownups {
+  background: var(--deep);
+  color: #fff;
+  padding: clamp(32px, 5vw, 64px) max(16px, 5vw);
+}
+#grownups > div {
+  max-width: 1140px;
+  margin: auto;
+}
+#grownups h2 {
+  font-size: clamp(30px, 4vw, 42px);
+}
+#grownups p {
+  max-width: 64ch;
+  margin: 12px 0;
+}
+#set {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  align-items: end;
+  margin: 24px 0 36px;
+}
+#set label {
+  display: grid;
+  gap: 6px;
+}
+#set input[type="text"] {
+  font:
+    700 22px Andika,
+    sans-serif;
+  color: var(--dk);
+  background: #fff;
+  border: 0;
+  border-radius: 14px;
+  padding: 10px 16px;
+  height: 54px;
+  width: min(280px, 80vw);
+}
+#set label.ck {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 54px;
+}
+#set input[type="checkbox"] {
+  width: 28px;
+  height: 28px;
+  accent-color: #ff4f7b;
+}
+#set button {
+  min-height: 54px;
+  padding: 0 20px;
+  border: 2px solid #ffffff80;
+  border-radius: 14px;
+}
+#tips {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px 40px;
+  margin-top: 20px;
+}
+#tips h3 {
+  font-size: 22px;
+  color: #ffd33d;
+}
+#tips p {
+  margin: 6px 0;
+}

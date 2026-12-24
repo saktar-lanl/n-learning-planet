@@ -1,0 +1,48 @@
+/* Letters: spell the child's name one letter at a time. */
+#play[data-g="letters"] {
+  --g: light-dark(#ffc4b0, #5b2f5e);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  flex-basis: 100%;
+}
+.lt {
+  width: clamp(48px, 20vw, 92px);
+  aspect-ratio: 1;
+  border-radius: 22%;
+  font:
+    700 clamp(34px, 12vw, 60px) / 1 Andika,
+    sans-serif;
+  display: grid;
+  place-items: center;
+}
+@media (min-width: 601px) {
+  .slot {
+    width: min(10.8%, 92px);
+    font-size: min(6vw, 56px);
+  }
+}
+#stage button.lt {
+  width: min(28%, 150px);
+  font-size: min(17vw, 96px);
+}
+.slot {
+  background: #ffffff59;
+  color: light-dark(#1d2b4f66, #ffffff80);
+  border: 4px dashed #fff;
+}
+.slot.now {
+  border: 6px solid #ff4f7b;
+}
+.slot.in {
+  background: #fff;
+  color: var(--dk);
+  border: 0;
+}
+#stage button.lt {
+  color: #fff;
+  box-shadow: 0 7px 0 #1d2b4f40;
+}

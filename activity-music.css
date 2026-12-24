@@ -1,0 +1,47 @@
+/* Music: a xylophone. Follow the star to play Twinkle, Twinkle, Little Star. */
+#play[data-g="music"] {
+  --g: light-dark(#cdbdf5, #36296b);
+}
+.xy {
+  display: flex;
+  align-items: center;
+  gap: 1.2%;
+  width: 100%;
+  height: min(56vh, 440px);
+  position: relative;
+}
+.xy button {
+  flex: 1;
+  border-radius: 18px;
+  position: relative;
+  box-shadow:
+    inset -7px 0 0 #0000001f,
+    0 7px 0 #1d2b4f33;
+}
+.xy button::before,
+.xy button::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ffffffb0;
+}
+.xy button::before {
+  top: 14px;
+}
+.xy button::after {
+  bottom: 14px;
+}
+.xy svg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  width: min(100%, 64px);
+  height: auto;
+  aspect-ratio: 1;
+  animation: pulse 0.7s ease-in-out infinite alternate;
+}

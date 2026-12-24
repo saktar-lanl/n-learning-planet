@@ -1,0 +1,134 @@
+/* The home page: underwater scene, mermaid and activity buttons. */
+#scene {
+  position: relative;
+  min-height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(var(--sky), var(--sky2) 62%);
+  isolation: isolate;
+}
+#scene > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+#scene header {
+  position: relative;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 18px max(16px, 3vw) 0;
+}
+#scene h1 {
+  font-size: clamp(30px, 5vw, 52px);
+  max-width: calc(100% - 120px);
+  overflow-wrap: anywhere;
+}
+#sleeps {
+  margin: 6px 0 0;
+  font:
+    600 clamp(17px, 2vw, 22px) / 1.2 Fredoka,
+    sans-serif;
+}
+#scene header a {
+  position: absolute;
+  right: max(16px, 3vw);
+  top: 18px;
+  color: var(--dk);
+  background: #fff;
+  border-radius: 99px;
+  padding: 9px 16px;
+  min-height: 44px;
+  text-decoration: none;
+  font-size: 15px;
+}
+#pool {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+  align-items: center;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 8px max(12px, 3vw);
+}
+#hero {
+  display: grid;
+  justify-items: center;
+  text-decoration: none;
+}
+#hero svg {
+  height: min(68vh, 560px);
+  width: 100%;
+  overflow: visible;
+  animation: bob 3.5s ease-in-out infinite alternate;
+}
+#doors {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px 2vw;
+}
+#doors a {
+  display: grid;
+  justify-items: center;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+#doors a:hover {
+  transform: translateY(-6px);
+}
+#doors a:active,
+#hero:active {
+  transform: scale(0.94);
+}
+#doors svg {
+  width: 100%;
+  height: clamp(76px, 17vh, 160px);
+  overflow: visible;
+}
+#doors span,
+#hero span {
+  color: var(--dk);
+  font:
+    600 clamp(15px, 2vw, 21px) / 1 Fredoka,
+    sans-serif;
+  text-align: center;
+  background: #fff;
+  border-radius: 99px;
+  padding: 8px 14px 9px;
+  margin-top: -4px;
+  position: relative;
+  box-shadow: 0 4px 0 #1d2b4f33;
+}
+#garden {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 4px;
+  height: 74px;
+  padding: 0 12px;
+}
+#garden svg {
+  width: 54px;
+  height: 54px;
+  flex: 0 1 54px;
+}
+@media (max-width: 640px) {
+  #pool {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: space-evenly;
+    gap: 10px;
+  }
+  #hero svg {
+    height: min(31vh, 280px);
+  }
+  #doors svg {
+    height: clamp(66px, 11vh, 110px);
+  }
+  #garden {
+    height: 58px;
+  }
+}

@@ -1,0 +1,15 @@
+/* Big and small: find the big or the small sea animal. */
+#play[data-g="sizes"] {
+  --g: light-dark(#a5ead0, #1b5058);
+}
+.sz {
+  width: min(48%, 46vh);
+}
+.sz.s {
+  width: min(20%, 19vh);
+}
+.sz svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}

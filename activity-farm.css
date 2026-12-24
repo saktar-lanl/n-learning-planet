@@ -1,0 +1,4 @@
+/* Farm: meet six farm animals, then find the one that is called. */
+#play[data-g="animals"] {
+  --g: light-dark(#a9dc82, #245246);
+}
